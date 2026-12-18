@@ -1,0 +1,27 @@
+% !TEX root = ../main.tex
+
+% Estilo de seção em negrito com linha divisória horizontal (\titlerule)
+\titleformat{\section}
+  {\large\bfseries}
+  {}
+  {0em}
+  {}
+  [\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+% Macro: \secao{Título}
+\newcommand{\secao}[1]{%
+  \section*{#1}%
+}
+
+% Macro: \projeto{Nome}{Link}{Stack}
+\newcommand{\projeto}[3]{%
+  \vspace{3pt}%
+  \noindent\textbf{#1}%
+  \if\relax\detokenize{#2}\relax\else
+    \hfill {\small \href{#2}{#2}}%
+  \fi
+  \par\nopagebreak
+  {\small\textit{Stack: #3}}\par\nopagebreak
+  \vspace{1pt}%
+}

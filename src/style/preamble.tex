@@ -1,0 +1,31 @@
+% !TEX root = ../main.tex
+
+% Codificação, fonte vetorial e idioma
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[brazilian]{babel}
+
+% Mapeamento Unicode para extração limpa em sistemas ATS
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% Papel A4 e margens padrão ATS (entre 0.5in e 1in)
+\usepackage[a4paper,margin=0.55in]{geometry}
+
+% Formatação de títulos e listas compactas
+\usepackage{titlesec}
+\usepackage{enumitem}
+
+% Links clicáveis sem bordas coloridas
+\usepackage[hidelinks]{hyperref}
+
+% Remoção de numeração de página, alinhamento à esquerda (ATS) e espaçamento
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\raggedbottom
+\AtBeginDocument{\raggedright}
+
+% Configuração global de listas (compactas e legíveis por ATS)
+\setlist[itemize]{nosep, leftmargin=1.4em, topsep=2pt, itemsep=1.5pt}
